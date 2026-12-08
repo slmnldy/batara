@@ -1,0 +1,4 @@
+UPDATE LOGO BATARA
+
+Logo SVG BATARA sudah dipasang pada navbar dan footer di seluruh 7 halaman, serta digunakan sebagai favicon browser.
+Salin/ekstrak seluruh isi folder batik-tanjung-bumi ke folder project lokal dan izinkan file ditimpa. Pastikan folder assets/images ikut disalin.

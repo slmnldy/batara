@@ -1,0 +1,13 @@
+UPDATE GAMBAR KARTU BERANDA BATARA
+
+1. Ekstrak isi folder update ini ke folder project batik-tanjung-bumi milik Anda.
+2. Izinkan index.html ditimpa.
+3. Salin folder assets/images beserta tiga file JPG ke folder assets/images project.
+4. Buka ulang localhost dan tekan Ctrl + Shift + R.
+
+Gambar kartu:
+- card-motif.jpg: detail motif batik
+- card-gentongan.jpg: proses pencelupan kain dalam gentong pewarna
+- card-showcase.jpg: kain batik yang dipajang di galeri/toko
+
+Gambar merupakan visual ilustratif hasil AI, bukan dokumentasi foto pengrajin atau toko tertentu.
