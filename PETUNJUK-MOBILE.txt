@@ -1,0 +1,8 @@
+UPDATE RESPONSIVE BATARA
+1. Ekstrak ZIP ini.
+2. Salin semua file HTML dan mobile.css ke root repository BATARA, timpa file HTML lama.
+3. Salin folder assets/images ke folder assets/images yang sudah ada (replace jika diminta).
+4. JANGAN hapus style.css atau script.js yang sudah ada di repository.
+5. Commit changes ke branch main.
+6. Tunggu GitHub Pages selesai deploy, lalu buka website di HP dan refresh.
+File mobile.css dimuat setelah style.css dan hanya menambahkan aturan responsif.
